@@ -1,0 +1,6 @@
+{
+  "name": "HemaScan",
+  "description": "AI-assisted microscopic blood smear cell detection, classification, and quantitative hematology research dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

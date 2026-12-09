@@ -1,11 +1,27 @@
-<div align="center">
+# HemaScan
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI-assisted microscopic blood smear cell detection and counting dashboard.
 
-  <h1>Built with AI Studio</h2>
+## Setup
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Run
 
-</div>
+```bash
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+## Build
+
+```bash
+npm run build
+```
+
+## Connecting a Backend API
+
+Cell detection runs in the browser through `src/services/detectionApi.ts` (`analyzeBloodSmear`). To connect a FastAPI + YOLOv8 endpoint, set `VITE_API_BASE_URL` (for example `http://localhost:8000`) or replace the adapter body in `src/services/detectionApi.ts` with a `POST /api/analyze` call.
